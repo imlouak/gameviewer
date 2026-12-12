@@ -1,0 +1,66 @@
+@media screen and (max-width: 1000px) {
+    .game-presentation {
+        gap: 30px;
+    }
+
+    .game-cover {
+        width: 240px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body[data-game] #game-title {
+        font-size: 30px;
+    }
+
+    .game-presentation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .game-tags {
+        justify-content: center;
+    }
+
+    .game-page {
+        padding: 40px 0;
+        gap: 40px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    body[data-game] #game-title {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    .game-button {
+        width: 220px;
+        max-width: 100%;
+        height: 50px;
+    }
+
+    .game-cover {
+        width: 200px;
+    }
+
+    .game-section h2 {
+        font-size: 22px;
+    }
+
+    #back-to-top {
+        bottom: 15px;
+        right: 15px;
+        width: 38px;
+        height: 38px;
+        font-size: 20px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}

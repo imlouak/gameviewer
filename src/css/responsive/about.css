@@ -1,0 +1,28 @@
+@media screen and (max-width: 768px) {
+    .about-page {
+        padding: 40px 0;
+        gap: 25px;
+    }
+
+    .about-page h1 {
+        font-size: 26px;
+    }
+
+    .about-page section {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .about-page h1 {
+        font-size: 23px;
+    }
+
+    .about-page h2 {
+        font-size: 19px;
+    }
+
+    .about-page p {
+        font-size: 14px;
+    }
+}

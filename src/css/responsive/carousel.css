@@ -1,0 +1,64 @@
+@media screen and (max-width: 1000px) {
+    .carousel {
+        gap: 20px;
+    }
+
+    .game-card.active {
+        width: 240px;
+    }
+
+    .game-card.previous,
+    .game-card.next {
+        width: 160px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .carousel {
+        gap: 15px;
+    }
+
+    .game-card.active {
+        width: 220px;
+    }
+
+    .game-card.previous,
+    .game-card.next {
+        width: 110px;
+    }
+
+    .arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .games {
+        padding: 25px 5%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .game-card.previous,
+    .game-card.next {
+        display: none;
+    }
+
+    .game-card.active {
+        width: 55vw;
+        max-width: 240px;
+    }
+
+    .carousel {
+        gap: 10px;
+    }
+
+    .games h1 {
+        font-size: 24px;
+    }
+
+    #game-description {
+        max-width: 90%;
+        font-size: 12px;
+    }
+}

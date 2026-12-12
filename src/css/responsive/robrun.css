@@ -1,0 +1,134 @@
+
+@media screen and (max-width: 1000px) {
+    .lenny-panel {
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .loot-gallery {
+        gap: 10px;
+    }
+
+    .loot-card {
+        padding: 10px;
+    }
+
+    .loot-card h3 {
+        font-size: 13px;
+    }
+
+    .district-list {
+        gap: 15px;
+    }
+
+    .wipe-panel {
+        padding: 25px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body[data-game="robrun"] .game-section h2 {
+        font-size: 27px;
+    }
+
+    .lenny-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .loot-gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .district-list {
+        grid-template-columns: 1fr;
+    }
+
+    .server-structure {
+        padding: 20px;
+    }
+
+    .robrun-figure figcaption {
+        padding: 20px;
+    }
+
+    .wipe-title h3 {
+        font-size: 50px;
+    }
+
+    .wipe-day {
+        height: 50px;
+        font-size: 16px;
+    }
+
+    .robrun-table th,
+    .robrun-table td {
+        padding: 15px;
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body[data-game="robrun"] .game-section h2 {
+        font-size: 23px;
+        letter-spacing: 1px;
+    }
+
+    .robrun-content p {
+        font-size: 14px;
+    }
+
+    .robrun-content h3 {
+        font-size: 21px;
+    }
+
+    .lenny-panel {
+        padding: 15px;
+    }
+
+    .lenny-debt {
+        min-height: 180px;
+        padding: 15px;
+    }
+
+    .lenny-debt h3 {
+        font-size: 38px;
+    }
+
+    .loot-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .loot-slot {
+        font-size: 40px;
+    }
+
+    .wipe-panel {
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .wipe-title span {
+        font-size: 11px;
+    }
+
+    .wipe-title h3 {
+        font-size: 42px;
+    }
+
+    .wipe-days {
+        gap: 4px;
+    }
+
+    .wipe-day {
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .wipe-labels {
+        font-size: 10px;
+    }
+
+    .robrun-table {
+        min-width: 450px;
+    }
+}

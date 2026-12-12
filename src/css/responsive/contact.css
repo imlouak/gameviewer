@@ -1,0 +1,13 @@
+@media screen and (max-width: 600px) {
+    #contact-form {
+        padding: 20px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-row .form-group {
+        min-width: 0;
+    }
+}

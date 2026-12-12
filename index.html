@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GamesViewer - Accueil</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body data-game="valorant">
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">GamesViewer</a>
+
+            <ul class="nav-links">
+                <li><a href="#games">Jeux</a></li>
+                <li><a href="src/pages/contact.html#suggestion">Suggérer</a></li>
+                <li><a href="src/pages/contact.html">Contact</a></li>
+                <li><a href="src/pages/about.html">À propos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="splash" aria-hidden="true"></div>
+
+        <section id="games" class="games">
+            <h1>Découvrez votre prochain jeu</h1>
+
+            <div class="carousel">
+                <div class="game-card previous">
+                    <img id="previous-game" src="src/images/fortnite.jpg" alt="Fortnite">
+                </div>
+
+                <button class="arrow" id="previous-btn" type="button" aria-label="Jeu précédent">
+                    &#10094;
+                </button>
+
+                <div class="game-card active">
+                    <img id="current-game" src="src/images/valorant.jpg" alt="Valorant">
+                </div>
+
+                <button class="arrow" id="next-btn" type="button" aria-label="Jeu suivant">
+                    &#10095;
+                </button>
+
+                <div class="game-card next">
+                    <img id="next-game" src="src/images/cs2.jpg" alt="Counter-Strike 2">
+                </div>
+            </div>
+
+            <div class="game-info">
+                <h2 id="game-title">Valorant</h2>
+
+                <p id="game-description">
+                    Maîtrisez vos agents dans un jeu de tir tactique en équipe.
+                </p>
+
+                <a class="game-button" id="game-link" href="src/pages/games/valorant.html">
+                    Découvrir le jeu
+                </a>
+            </div>
+        </section>
+
+        <section class="home-suggestion">
+            <h2>Un jeu manque à notre sélection ?</h2>
+
+            <p>
+                Faites-nous découvrir vos jeux préférés
+                en proposant un nouveau jeu à ajouter sur GamesViewer.
+            </p>
+
+            <a class="suggestion-button" href="src/pages/contact.html#suggestion">
+                Suggérer un jeu
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>GamesViewer &copy; 2026</p>
+    </footer>
+
+    <button id="back-to-top" type="button" aria-label="Retour en haut" hidden>
+        &#8593;
+    </button>
+
+</body>
+</html>

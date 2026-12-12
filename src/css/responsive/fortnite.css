@@ -1,0 +1,50 @@
+
+@media screen and (max-width: 1000px) {
+    .fortnite-split {
+        gap: 20px;
+    }
+
+    .skins-gallery {
+        gap: 15px;
+    }
+
+    .skin-info {
+        padding: 15px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .fortnite-split {
+        grid-template-columns: 1fr;
+    }
+
+    .skins-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body[data-game="fortnite"] .game-section h2 {
+        font-size: 27px;
+    }
+
+    .fortnite-figure figcaption {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .skins-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-game="fortnite"] .game-section h2 {
+        font-size: 24px;
+    }
+
+    .skin-info h3 {
+        font-size: 23px;
+    }
+
+    .fortnite-content p {
+        font-size: 14px;
+    }
+}

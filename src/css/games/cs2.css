@@ -1,0 +1,154 @@
+
+body[data-game="cs2"] {
+    --background: #252019;
+    --accent: #ffb347;
+}
+
+body[data-game="cs2"] .game-section h2 {
+    font-family: Impact, Arial, sans-serif;
+    font-size: 30px;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-left: 6px solid var(--accent);
+}
+
+body[data-game="cs2"] .feature {
+    background-color: #292e34;
+    border: 1px solid #ffffff15;
+    border-bottom: 3px solid #ffb34760;
+    border-radius: 3px;
+}
+
+body[data-game="cs2"] .gallery-item {
+    border-radius: 3px;
+}
+
+.cs2-comparison img {
+    aspect-ratio: auto;
+}
+
+.cs2-comparison-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.cs2-link {
+    padding: 10px 20px;
+    background-color: #ffffff10;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cs2-link:hover {
+    background-color: var(--accent);
+    color: #252019;
+}
+
+.cs2-maps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cs2-map {
+    overflow: hidden;
+    background-color: #292e34;
+    border: 1px solid #ffffff15;
+    border-bottom: 3px solid var(--accent);
+    border-radius: 3px;
+    transition: transform 0.3s;
+}
+
+.cs2-map:hover {
+    transform: translateY(-5px);
+}
+
+.cs2-map .gallery-item {
+    border-radius: 0;
+}
+
+.cs2-map figcaption {
+    padding: 20px;
+}
+
+.cs2-map h3 {
+    color: var(--accent);
+    font-family: Impact, Arial, sans-serif;
+    font-size: 24px;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.cs2-map p {
+    color: #aaaaaa;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.cs2-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.cs2-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cs2-content h3 {
+    color: var(--accent);
+    font-size: 23px;
+}
+
+.cs2-content p {
+    color: #bbbbbb;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.cs2-rarities {
+    display: flex;
+    gap: 6px;
+    margin-top: 20px;
+}
+
+.rarity {
+    flex: 1;
+    height: 8px;
+    border-radius: 2px;
+}
+
+.rarity.grey {
+    background-color: #b0c3d9;
+}
+
+.rarity.blue {
+    background-color: #4b69ff;
+}
+
+.rarity.purple {
+    background-color: #8847ff;
+}
+
+.rarity.pink {
+    background-color: #d32ce6;
+}
+
+.rarity.red {
+    background-color: #eb4b4b;
+}
+
+.rarity.gold {
+    background-color: #e4ae39;
+}
