@@ -2,6 +2,25 @@
 const mainPath = document.currentScript.src;
 const root = mainPath.substring(0, mainPath.lastIndexOf("/") + 1);
 
+const favicon = document.createElement("link");
+
+favicon.rel = "icon";
+favicon.type = "image/png";
+favicon.href = root + "src/images/gv.png";
+
+document.head.appendChild(favicon);
+
+const logo = document.querySelector(".logo");
+
+if (logo) {
+    const logoImage = document.createElement("img");
+
+    logoImage.src = root + "src/images/gv.png";
+    logoImage.alt = "";
+
+    logo.prepend(logoImage);
+}
+
 const scripts = ["src/js/games.js"];
 
 if (document.getElementById("current-game")) {
