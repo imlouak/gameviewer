@@ -9,10 +9,6 @@
 }
 
 @media screen and (max-width: 768px) {
-    body[data-game] #game-title {
-        font-size: 30px;
-    }
-
     .game-presentation {
         flex-direction: column;
         text-align: center;
@@ -24,15 +20,31 @@
 
     .game-page {
         padding: 40px 0;
-        gap: 40px;
+        gap: 30px;
     }
 
-    .gallery {
-        grid-template-columns: 1fr;
+    .game-details h1 {
+        font-size: 30px;
+    }
+
+    .related-game {
+        align-self: center;
+    }
+
+    body[data-game] #game-title {
+        font-size: 30px;
     }
 }
 
 @media screen and (max-width: 600px) {
+    .game-cover {
+        width: 200px;
+    }
+
+    .game-details p {
+        font-size: 14px;
+    }
+
     body[data-game] #game-title {
         font-size: 28px;
         letter-spacing: 1px;
@@ -42,14 +54,6 @@
         width: 220px;
         max-width: 100%;
         height: 50px;
-    }
-
-    .game-cover {
-        width: 200px;
-    }
-
-    .game-section h2 {
-        font-size: 22px;
     }
 
     #back-to-top {

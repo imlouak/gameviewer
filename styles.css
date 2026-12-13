@@ -7,11 +7,6 @@
 @import url("src/css/animations.css");
 
 @import url("src/css/games/common.css");
-@import url("src/css/games/minecraft.css");
-@import url("src/css/games/fortnite.css");
-@import url("src/css/games/valorant.css");
-@import url("src/css/games/cs2.css");
-@import url("src/css/games/robrun.css");
 
 @import url("src/css/responsive/common.css");
 @import url("src/css/responsive/navbar.css");
@@ -19,8 +14,3 @@
 @import url("src/css/responsive/home.css");
 @import url("src/css/responsive/contact.css");
 @import url("src/css/responsive/about.css");
-@import url("src/css/responsive/minecraft.css");
-@import url("src/css/responsive/fortnite.css");
-@import url("src/css/responsive/valorant.css");
-@import url("src/css/responsive/cs2.css");
-@import url("src/css/responsive/robrun.css");
