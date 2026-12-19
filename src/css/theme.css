@@ -1,0 +1,176 @@
+
+#theme-toggle {
+    padding: 10px 15px;
+    background-color: #ffffff10;
+    color: #ffffff;
+    border: 1px solid #ffffff25;
+    border-radius: 6px;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: #ffffff25;
+}
+
+body[data-theme="light"] {
+    --background: #f2f2f2;
+    --text: #202020;
+    --secondary: #ffffff;
+
+    background-color: #f2f2f2;
+    color: #202020;
+}
+
+body[data-theme="light"] header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dddddd;
+}
+
+body[data-theme="light"] .nav-links a {
+    color: #555555;
+}
+
+body[data-theme="light"] .nav-links a:hover {
+    color: var(--accent);
+}
+
+body[data-theme="light"] footer {
+    background-color: #e5e5e5;
+    color: #666666;
+    border-top: 1px solid #dddddd;
+}
+
+body[data-theme="light"] #theme-toggle {
+    background-color: #eeeeee;
+    color: #222222;
+    border-color: #cccccc;
+}
+
+body[data-theme="light"] #theme-toggle:hover {
+    background-color: #dddddd;
+}
+
+body[data-theme="light"] .game-details p,
+body[data-theme="light"] .home-suggestion p,
+body[data-theme="light"] .highlight-card p,
+body[data-theme="light"] .home-about p,
+body[data-theme="light"] .section-description {
+    color: #555555;
+}
+
+body[data-theme="light"] .highlight-card,
+body[data-theme="light"] .about-page section {
+    background-color: #ffffff;
+    border-color: #dddddd;
+}
+
+body[data-theme="light"] .game-tags span {
+    background-color: #ffffff;
+    border-color: #dddddd;
+    color: #333333;
+}
+
+body[data-theme="light"] .related-game {
+    color: var(--accent);
+}
+
+body[data-theme="light"] .related-game:hover {
+    color: #ffffff;
+}
+
+body[data-theme="light"] .home-suggestion,
+body[data-theme="light"] .home-highlights,
+body[data-theme="light"] .home-about {
+    border-color: #dddddd;
+}
+
+body[data-theme="light"] .contact-page,
+body[data-theme="light"] .about-page {
+    color: #222222;
+}
+
+body[data-theme="light"] #contact-form,
+body[data-theme="light"] .member {
+    background-color: #ffffff;
+    border-color: #dddddd;
+}
+
+body[data-theme="light"] .form-group label {
+    color: #333333;
+}
+
+body[data-theme="light"] .form-group input,
+body[data-theme="light"] .form-group select,
+body[data-theme="light"] .form-group textarea {
+    background-color: #f5f5f5;
+    color: #222222;
+    border-color: #cccccc;
+}
+
+body[data-theme="light"] .page-description,
+body[data-theme="light"] .about-page p {
+    color: #555555;
+}
+
+body[data-theme="light"] .github-link {
+    color: #333333;
+    border-color: #cccccc;
+}
+
+body[data-theme="light"] .github-link img {
+    filter: none;
+}
+
+body[data-theme="light"] .github-link:hover {
+    background-color: #eeeeee;
+    color: #111111;
+}
+
+body[data-theme="light"] #back-to-top {
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #cccccc;
+}
+
+body[data-theme="light"] #back-to-top:hover {
+    background-color: #dddddd;
+}
+
+body[data-theme="light"] .arrow {
+    background-color: #ffffff;
+    border-color: #dddddd;
+    color: #333333;
+}
+
+body[data-theme="light"] .arrow:hover {
+    background-color: #dddddd;
+    color: #111111;
+}
+
+body[data-theme="light"] #game-description {
+    color: #555555;
+}
+
+body[data-theme="light"] .technologies span {
+    background-color: #ffffff;
+    border-color: #dddddd;
+    color: #333333;
+}
+
+body[data-theme="light"][data-game] {
+    background-color: #f2f2f2;
+    color: #202020;
+}
+
+body[data-theme="light"] .game-cover {
+    box-shadow: 0 10px 30px #00000025;
+}
+
+@media screen and (max-width: 768px) {
+    #theme-toggle {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+}

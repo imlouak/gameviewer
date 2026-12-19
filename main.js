@@ -65,3 +65,47 @@ if (backToTop) {
         });
     });
 }
+
+const navbar = document.querySelector(".navbar");
+
+const savedTheme = localStorage.getItem("gamesviewer-theme") || "dark";
+
+document.body.dataset.theme = savedTheme;
+
+if (navbar) {
+    const themeButton = document.createElement("button");
+
+    themeButton.id = "theme-toggle";
+    themeButton.type = "button";
+
+    function updateThemeButton() {
+        if (document.body.dataset.theme === "dark") {
+            themeButton.textContent = "Passer au Clair";
+            themeButton.setAttribute("aria-label", "Activer le thème clair");
+            themeButton.setAttribute("aria-pressed", "false");
+        } else {
+            themeButton.textContent = "Passer au Sombre";
+            themeButton.setAttribute("aria-label", "Activer le thème sombre");
+            themeButton.setAttribute("aria-pressed", "true");
+        }
+    }
+
+    updateThemeButton();
+
+    themeButton.addEventListener("click", function () {
+        if (document.body.dataset.theme === "dark") {
+            document.body.dataset.theme = "light";
+        } else {
+            document.body.dataset.theme = "dark";
+        }
+
+        localStorage.setItem(
+            "gamesviewer-theme",
+            document.body.dataset.theme
+        );
+
+        updateThemeButton();
+    });
+
+    navbar.appendChild(themeButton);
+}
