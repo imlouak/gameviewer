@@ -168,6 +168,10 @@ body[data-theme="light"] .game-cover {
     box-shadow: 0 10px 30px #00000025;
 }
 
+body[data-theme="light"] .logo img {
+    filter: invert(1);
+}
+
 @media screen and (max-width: 768px) {
     #theme-toggle {
         padding: 8px 10px;
